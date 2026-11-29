@@ -1,0 +1,22 @@
+{
+  "name": "fieldworks",
+  "displayName": "FieldWorks",
+  "version": "0.1.0",
+  "description": "Read your FieldWorks business requests, scheduled jobs and customer history in Cursor.",
+  "author": {"name": "FieldWorks"},
+  "homepage": "https://fieldworksplatform.app",
+  "keywords": ["field-service", "small-business", "scheduling"],
+  "logo": "assets/logo.png",
+  "mcpServers": "mcp.json",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "FIELDWORKS_CURSOR_CLIENT_ID": {
+        "type": "string",
+        "title": "FieldWorks OAuth client ID",
+        "description": "Public client identifier supplied by FieldWorks for the read-only pilot."
+      }
+    },
+    "required": ["FIELDWORKS_CURSOR_CLIENT_ID"]
+  }
+}

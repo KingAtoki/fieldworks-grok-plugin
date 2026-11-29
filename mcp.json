@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "fieldworks": {
+      "url": "https://mcp.fieldworksplatform.app/cursor/mcp",
+      "auth": {
+        "CLIENT_ID": "${FIELDWORKS_CURSOR_CLIENT_ID}",
+        "scopes": ["fieldworks:read", "offline_access"]
+      }
+    }
+  }
+}
