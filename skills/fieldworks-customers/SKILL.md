@@ -1,6 +1,6 @@
 ---
 name: fieldworks-customers
-description: "Review a FieldWorks customer and their returned history before a call."
+description: "Review a FieldWorks customer and their returned history, or add or edit a customer when the connection allows it."
 ---
 
 # Customers
@@ -13,7 +13,7 @@ say what period the returned records cover. Never export contacts or infer spend
 
 ## Review a requested customer save
 
-Use `preview_contact_save` only when Cursor advertises it for this connection and
+Use `preview_contact_save` only when FieldWorks advertises it for this connection and
 the owner asks to add or edit a customer in the selected business. Use the
 exact supplied details. For an edit, use the known saved contact reference
 or match the exact current name, email, or phone. If the result reports an
@@ -45,10 +45,10 @@ on the selected business's Payments screen (`/dashboard/<org>/payments`).
 These paths describe destinations, not IDs to fabricate. If no exact handoff is
 returned, link to https://admin.fieldworksplatform.app/ai/connections and ask the
 owner to open the correct business. Never decode opaque references or invent IDs.
-Keep contact changes separate from requests, quote actions or messages.
+Keep contact changes separate from requests and quote actions.
 Follow the relevant advertised workflow for those actions. A draft alone
 does not authorize delivery.
-A fully enabled Cursor grant is scoped to the selected business. Preserve the
+A fully enabled FieldWorks grant is scoped to the selected business. Preserve the
 scope of an existing read-only grant and stop when a write tool is unavailable.
 Eligible actions follow the saved permission mode after reading records.
 Continue to follow each action's FieldWorks approval or handoff requirement.

@@ -1,6 +1,6 @@
 ---
 name: fieldworks-chief-of-staff
-description: "Prepare an on-demand brief from the connected FieldWorks business requests, jobs and customers."
+description: "Prepare an on-demand brief of the connected FieldWorks business, including requests, jobs and customers, and start requested follow-up work."
 ---
 
 # Chief Of Staff
@@ -33,19 +33,19 @@ on the selected business's Payments screen (`/dashboard/<org>/payments`).
 These paths describe destinations, not IDs to fabricate. If no exact handoff is
 returned, link to https://admin.fieldworksplatform.app/ai/connections and ask the
 owner to open the correct business. Never decode opaque references or invent IDs.
-A brief reads only. For a requested follow-up, the Cursor catalog may offer
-work on the exact request, quote, job or thread. For business setup, prefer
+A brief reads only. For a requested follow-up, the available FieldWorks tools may offer
+work on the exact request, quote or job. For business setup, prefer
 the advertised profile, services, coverage, inventory and hours reads. Review a
 business phone change separately in FieldWorks, even in automatic mode. An
 owner-required status conveys the current role boundary without sending a
 notification. Open the FieldWorks count form for physical counts.
 
-Follow the advertised Cursor tools for the selected business. Use the saved
+Follow the advertised FieldWorks tools for the selected business. Use the saved
 Rowe mode and the preview's approval requirement. When FieldWorks approval is
 required, open the returned review before using the matching confirmation
 token. Report the actual receipt. Use the exact FieldWorks handoff when the
 tool returns one.
-A fully enabled Cursor grant is scoped to the selected business. Preserve the
+A fully enabled FieldWorks grant is scoped to the selected business. Preserve the
 scope of an existing read-only grant and stop when a write tool is unavailable.
 Eligible actions follow the saved permission mode after reading records.
 Continue to follow each action's FieldWorks approval or handoff requirement.

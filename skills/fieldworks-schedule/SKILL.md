@@ -1,6 +1,6 @@
 ---
 name: fieldworks-schedule
-description: "Review upcoming FieldWorks jobs and prepare for visits using existing read tools."
+description: "Review upcoming FieldWorks jobs and prepare for visits, and make requested appointment, job status and worker assignment changes."
 ---
 
 # Schedule
@@ -36,12 +36,12 @@ the exact job. Use `preview_job_assignment_change`,
 advertised. Check returned time zone and worker details before review. For
 workflows that require the job screen, follow the exact returned handoff.
 
-Follow the advertised Cursor tools for the selected business. Use the saved
+Follow the advertised FieldWorks tools for the selected business. Use the saved
 Rowe mode and the preview's approval requirement. When FieldWorks approval is
 required, open the returned review before using the matching confirmation
 token. Report the actual receipt. Use the exact FieldWorks handoff when the
 tool returns one.
-A fully enabled Cursor grant is scoped to the selected business. Preserve the
+A fully enabled FieldWorks grant is scoped to the selected business. Preserve the
 scope of an existing read-only grant and stop when a write tool is unavailable.
 Eligible actions follow the saved permission mode after reading records.
 Continue to follow each action's FieldWorks approval or handoff requirement.

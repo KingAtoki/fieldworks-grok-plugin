@@ -1,8 +1,8 @@
 {
   "name": "fieldworks",
   "displayName": "FieldWorks",
-  "version": "0.3.0",
-  "description": "Use Rowe in Cursor to read records and apply authorized changes for the selected FieldWorks business, with FieldWorks review when required.",
+  "version": "0.3.1",
+  "description": "Connects Grok Build and Grok Bot to your FieldWorks business through Rowe to read and, with permission, change your profile, services, requests, quotes, jobs, inventory and schedule.",
   "author": {
     "name": "FieldWorks"
   },
@@ -13,7 +13,10 @@
     "field-service",
     "small-business",
     "scheduling",
-    "crm"
+    "crm",
+    "inventory",
+    "quotes",
+    "job-management"
   ],
   "logo": "assets/logo.png",
   "skills": "skills",
