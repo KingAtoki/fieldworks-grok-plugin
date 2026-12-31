@@ -1,17 +1,17 @@
 # FieldWorks
 
-Use Rowe, the FieldWorks assistant, from Grok Build (formerly Cursor) or Grok Bot to review and manage one FieldWorks business. Ask what needs your attention today, what's booked this week, or which requests are waiting, and ask Rowe to make changes for you.
+Use Rowe, the FieldWorks assistant, from Grok Build (formerly Cursor) or Grok Bot to review and manage your FieldWorks businesses. Ask what needs your attention today, what's booked this week, or which requests are waiting, and ask Rowe to make changes for you.
 
 ## Install and connect
 
 1. Install the FieldWorks plugin in Grok Build or Grok Bot. On Grok Build desktop, version 3.26.13 or later is required.
 2. Connect the FieldWorks server. No client ID, secret, password or token needs to be entered: the plugin points to `https://mcp.fieldworksplatform.app/cursor/mcp`, and FieldWorks sign-in is discovered automatically (OAuth with PKCE).
 3. Sign in with your verified FieldWorks owner, super admin or admin account.
-4. Choose **one business**, review the access FieldWorks offers for that business, and approve it.
+4. Choose **1 to 20 businesses**, review the access FieldWorks offers for each business, and approve it.
 
-You need an existing, verified FieldWorks account with an active business. Connecting never creates an account or business. Business owners and super admins can approve access for Rowe to make changes when Rowe is enabled for the selected business. Other admins can approve read-only access. Worker and customer-only accounts cannot connect.
+You need an existing, verified FieldWorks account with an active business. Connecting never creates an account or business. Business owners and super admins can approve access for Rowe to make changes when Rowe is enabled for a selected business. Other admins can approve read-only access. Worker and customer-only accounts cannot connect.
 
-Each connection covers one business. To use a different business, disconnect and reconnect, then choose that business.
+Each connection covers the 1 to 20 businesses you choose when you connect. Start with `list_rowe_businesses` to see the businesses on this connection. When more than one business is connected, say which business you mean; each tool takes that business's exact `business_ref` from the list. To change which businesses are connected, sign out of FieldWorks in Grok Build or Grok Bot and connect again. Approving the new selection replaces the previous set of businesses.
 
 ### Saving customers
 
@@ -19,7 +19,7 @@ Saving customers is optional. If you want the plugin to add or edit customers, s
 
 ### Existing connections
 
-Existing connections keep the access they were originally granted, and updating the plugin does not add permissions. To get the access described here, disconnect FieldWorks in Grok Build or Grok Bot and under Integrations in FieldWorks, then connect again and approve the access for one business.
+Existing connections keep the access they were originally granted, and updating the plugin does not add permissions. To get the access described here, disconnect FieldWorks in Grok Build or Grok Bot and under Integrations in FieldWorks, then connect again and approve the access for the businesses you choose.
 
 ## What you can do
 
@@ -37,7 +37,7 @@ Available tools reflect your current business, role and approved access.
 
 ## Approvals
 
-The plugin follows the Rowe permission mode saved in FieldWorks under **Settings → AI assistant**:
+Edits follow the approval setting of the business being changed. By default, a change waits for your approval on a FieldWorks review card. The plugin follows the Rowe permission mode saved for that business in FieldWorks under **Settings → AI assistant**:
 
 - **Review every change**: Rowe waits for your approval before saving a change.
 - **Review important changes**: Rowe saves routine changes automatically and asks you to approve important ones, such as names, prices and activation.

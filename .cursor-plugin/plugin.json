@@ -1,8 +1,8 @@
 {
   "name": "fieldworks",
   "displayName": "FieldWorks",
-  "version": "0.3.1",
-  "description": "Connects Grok Build and Grok Bot to your FieldWorks business through Rowe to read and, with permission, change your profile, services, requests, quotes, jobs, inventory and schedule.",
+  "version": "0.3.2",
+  "description": "Connects Grok Build and Grok Bot to your FieldWorks businesses through Rowe to read and, with permission, change your profile, services, requests, quotes, jobs, inventory and schedule.",
   "author": {
     "name": "FieldWorks"
   },
